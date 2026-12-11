@@ -1,0 +1,6 @@
+{
+  "name": "AttendEase",
+  "description": "Real-time attendance tracker, kiosk check-in station, and admin dashboard powered by Google Sheets.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
